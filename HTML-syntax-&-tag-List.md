@@ -1,6 +1,7 @@
 ## element
 element.id 는 element의 id 속성을 참조하고, element.dataset.id는 element의 사용자 정의 속성인 data 속성 중 id를 참조합니다.
 
+```html
 <div id="user" data-id="1234567890" data-user="johndoe" data-date-of-birth>John Doe</div>
 <script>
   const el = document.querySelector('#user');
@@ -10,6 +11,7 @@ element.id 는 element의 id 속성을 참조하고, element.dataset.id는 eleme
   // el.dataset.user === 'johndoe'
   // el.dataset.dateOfBirth === ''
 </script>
+```
 
 html 데이터 속성 관련 가이드 참고하시면 좋을 것 같습니다.
 https://developer.mozilla.org/ko/docs/Web/API/HTMLOrForeignElement/dataset
