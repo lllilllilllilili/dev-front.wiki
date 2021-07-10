@@ -3,7 +3,7 @@
 - [react syntax](https://github.com/lllilllilllilili/dev-front/wiki/react-syntax)
 
 ![HTML5](https://img.shields.io/badge/-white?style=social&logo=HTML5) HTML5
-- [tag list](https://github.com/lllilllilllilili/dev-front/wiki/Tag-List)
+- [HTML syntax & tag list](https://github.com/lllilllilllilili/dev-front/wiki/HTML-syntax-&-tag-List)
 
 ![CSS3](https://img.shields.io/badge/-black?style=social&logo=CSS3) CSS3
 - [css list](https://github.com/lllilllilllilili/dev-front/wiki/css-list)
