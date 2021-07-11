@@ -10,3 +10,6 @@
 
 Utils
 - [utils](https://github.com/lllilllilllilili/dev-front/wiki/utils)
+
+Issue
+- [Issue](https://github.com/lllilllilllilili/dev-front/wiki/Issue)
