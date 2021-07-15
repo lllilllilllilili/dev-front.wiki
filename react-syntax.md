@@ -38,3 +38,31 @@ function Glossary(props) {
   );
 }
 ```
+## useState
+`useState`함수는 하나의 상태 값만 관리할 수 있습니다. 
+
+## useEffect
+`componentDidMount`와 `componentDidUpdate`를 합친 형태입니다. 즉, 리액트 컴포넌트가 렌더링될 때마다 특정 작업을 수행하도록 설정할 수 있는 Hook 입니다. 
+
+특히, `Mount`되는 시점에서만 render 시키고 싶을 때는 아래와 같이 코드를 작성합니다.
+```javascript
+useEffect(()=>{
+   console.log('마운트될 때만 실행됩니다.');
+},[]);
+```
+
+또, 특정 값을 업데이트 해주고 싶을 때 아래와 같이 사용합니다.
+```javascript 
+useEffect(()=>{
+   console.log(name);
+}, [name]);
+```
+```javascript
+useEffect(()=>{
+   //현재 2번째 인자에 name이 들어가 있어 업데이트 시 변경되는 부분이 있지만, [] 을 주게 되면 업데이트가 이루어지지 않습니다.
+   return() => {
+      //unmount 되는 시점에서 반환됩니다.
+   }
+}, [name]);
+```
+
