@@ -72,6 +72,7 @@ _**useImperativeHandle customizes the instance value that is exposed to parent c
 
 부모에게 자식의 메서드를 넘겨야 하는 상황이 발생 할때 `useImperativeHandle`는 유용하게 사용된다.
 
+## 컴포넌트 로컬 변수
 컴포넌트 로컬 변수를 사용해야 할 때도 `useRef`를 활용할 수 있습니다. 
 
 여기서 로컬 변수는 렌더링과 상관없이 바뀔 수 있는 값을 의미합니다. 
