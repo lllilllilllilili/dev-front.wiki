@@ -71,3 +71,5 @@ React 공식 홈페이지에서는 아래와 같이 설명하고 있다.
 _**useImperativeHandle customizes the instance value that is exposed to parent components when using ref. As always, imperative code using refs should be avoided in most cases. useImperativeHandle should be used with forwardRef.**_
 
 부모에게 자식의 메서드를 넘겨야 하는 상황이 발생 할때 `useImperativeHandle`는 유용하게 사용된다.
+
+컴포넌트 로컬 변수를 사용해야 할 때도 `useRef`를 활용할 수 있습니다. 여기서 로컬 변수는 렌더링과 상관없이 바뀔 수 있는 값을 의미합니다. 
